@@ -1,0 +1,22 @@
+# Variáveis de ambiente e credenciais
+.env
+
+# Banco de dados local
+*.db
+*.sqlite3
+database.db
+
+# Ambientes virtuais e cache do Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Scripts de testes com tokens gravados
+teste.py
+
+# Configurações de IDE
+.vscode/
+.idea/
